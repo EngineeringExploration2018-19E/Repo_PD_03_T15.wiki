@@ -1,10 +1,10 @@
  PHASE 1: PROBLEM DEFINITION 
 #  CASE STUDY:
 
-## 1. NEED STATEMENT: 
+###  1. NEED STATEMENT: 
                  Robot artist
 
-## 2. DESIGERS:        
+###   2. DESIGNERS:        
                     
              Basavaraj
                     
@@ -14,10 +14,10 @@
 
              Akshay
 
-## 3. CLIENTS:  
+###  3. CLIENTS:  
                Kle Tech
 
-## 4. USERS: Common people
+###  4. USERS: Common people
 
 |Questions such as|	This question helps the designer to|
 |-----------------|-----------------------------------------|
@@ -42,7 +42,7 @@
 
 	
 
-## 1.1	Prepare a list of design objectives
+###  1.1	Prepare a list of design objectives
 
  1] It should draw the structure based on the input 
  
@@ -51,11 +51,11 @@
  3] It should be light weight.
 
 
-## Revised problem definition: 
+###  Revised problem definition: 
 
 Design a plane drawing machine, which draw the structures based on the input provided, which should be user friendly and should be light weight.
 
-## 1.2 prioritize the identified design objectives
+###  1.2 prioritize the identified design objectives
  
 Priority among various objectives is set through a technique called pair wise comparison chart (pcc)
 
@@ -68,7 +68,7 @@ Priority among various objectives is set through a technique called pair wise co
 
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem statement is formulated as follows 
 
-##  1.3 identify constraints
+###   1.3 identify constraints
  1. It must contain a drawing tool.
  2. It must be non conducting material.
  3. cost must be less than 4000. 
@@ -76,7 +76,7 @@ Based on the information gathered through interaction with client, initial surve
 ### Revised problem definition:
  Design a plane drawing machine, which draw the structures based on the input provided, which should be user friendly and should be light weight.
 
-## 1.4 Identify functions: 
+###  1.4 Identify functions: 
 1. It should possess sensors. 
 2. It should be controlled by both manual RC and AI
 ### Revised problem definition: 
