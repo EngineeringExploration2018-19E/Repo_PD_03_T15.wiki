@@ -46,7 +46,7 @@ In an art and craft supply store there is a need for a machine which draws given
 ### 1.1	Prepare a list of design objectives
 1] It should draw the structure based on the input.
 2] It should be user friendly
-3 ] It should be light weight.
+3 ] weight should not exceed 500 grams
  Revised problem definition: Design a plane drawing machine, which draw the structures based on the input provided, which should be user friendly and should be light weight.
 
  
